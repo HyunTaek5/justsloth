@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
-2:"/_next/static/chunks/0r96ajxzkzlk-.js"
-3:"/_next/static/chunks/2_ivkwkxmhv10.js"
+2:"/_next/static/chunks/29mkczu5z22zz.js"
+3:"/_next/static/chunks/34rdcqdtt8mri.js"
 4:"/_next/static/chunks/06agw4bohkool.js"
 5:I[8499,["$2","$3","$4"],"themeInitScript"]
 6:"GoogleTagManager"
@@ -10,11 +10,11 @@
 a:I[8499,["$2","$3","$4"],"ThemeProvider"]
 b:I[39756,["$2","$3","$4"],"default"]
 c:I[37457,["$2","$3","$4"],"default"]
-d:"/_next/static/chunks/2xum0olb-19nk.js"
-e:"/_next/static/chunks/2sqvn9uurs_st.js"
+d:"/_next/static/chunks/2yhisf9csll42.js"
+e:"/_next/static/chunks/0m7m53ilht2cu.js"
 f:I[29306,["$2","$3","$4","$d","$e"],"default"]
 10:I[54576,["$2","$3","$4"],"GoogleAnalytics"]
-12:"/_next/static/chunks/068w4sj_7i06r.js"
+12:"/_next/static/chunks/2ymufyg82d83c.js"
 13:I[5949,["$2","$3","$4","$12","$e"],"Loader"]
 14:"DesktopEasterEgg"
 15:I[62424,["$2","$3","$4","$12","$e"],"$14"]
@@ -28,15 +28,15 @@ f:I[29306,["$2","$3","$4","$d","$e"],"default"]
 24:I[68027,["$2","$3","$4"],"default",1]
 :HL["https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css","style",{"crossOrigin":"anonymous"}]
 18:X
-19:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L1a",[["$","script","script-0",{"src":"/_next/static/chunks/3702jq5v5c1mt.js","async":true,"nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}],"p":false,"v":null}}]]
+19:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L1a",[["$","script","script-0",{"src":"/_next/static/chunks/3e0rmeaub9jhh.js","async":true,"nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}],"p":false,"v":null}}]]
 17:[["children",{"s":{"n":"slug","t":"c","k":"posts/TIL/2023/2023-11/NestJs/Pipes","s":["desktop","posts","resume"]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$18"},"c":"$Q19"}]]
-11:[["children",{"s":"(blog)","h":131584,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/068w4sj_7i06r.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2sqvn9uurs_st.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":[["$","$L15",null,{}],["$","$L16",null,{"children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lf",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q17"}]]
-0:{"P":null,"c":["","posts","TIL","2023","2023-11","NestJs","Pipes",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/0r96ajxzkzlk-.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2_ivkwkxmhv10.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/06agw4bohkool.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$5"}}],["$","link",null,{"rel":"preconnect","href":"https://cdn.jsdelivr.net","crossOrigin":"anonymous"}],["$","link",null,{"rel":"stylesheet","href":"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css","crossOrigin":"anonymous"}]]}],["$","$L7",null,{"gtmId":"GTM-53RCDFWB"}],["$","body",null,{"children":[["$","$L8",null,{}],["$","$L9",null,{"children":["$","$La",null,{"children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lf",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}],["$","div",null,{"id":"modal-root"}]]}],["$","$L10",null,{"gaId":"G-EEPZ0FD9TM"}]]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$24",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"6h7p-D29zVAjB_5YfY9pL"}
-25:"/_next/static/chunks/3702jq5v5c1mt.js"
+11:[["children",{"s":"(blog)","h":131584,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2ymufyg82d83c.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0m7m53ilht2cu.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":[["$","$L15",null,{}],["$","$L16",null,{"children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lf",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q17"}]]
+0:{"P":null,"c":["","posts","TIL","2023","2023-11","NestJs","Pipes",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/29mkczu5z22zz.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/34rdcqdtt8mri.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/06agw4bohkool.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$5"}}],["$","link",null,{"rel":"preconnect","href":"https://cdn.jsdelivr.net","crossOrigin":"anonymous"}],["$","link",null,{"rel":"stylesheet","href":"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css","crossOrigin":"anonymous"}]]}],["$","$L7",null,{"gtmId":"GTM-53RCDFWB"}],["$","body",null,{"children":[["$","$L8",null,{}],["$","$L9",null,{"children":["$","$La",null,{"children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lf",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}],["$","div",null,{"id":"modal-root"}]]}],["$","$L10",null,{"gaId":"G-EEPZ0FD9TM"}]]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$24",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ezUYlHQYYIYFxt1k-bzHa"}
+25:"/_next/static/chunks/3e0rmeaub9jhh.js"
 26:I[67055,["$2","$3","$4","$12","$e","$25"],"PostClient"]
 18:C
 20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-27:T19ef,<h1>NestJs - Pipes</h1>
+27:T260f,<h1>NestJs - Pipes</h1>
 <p>NestJs - 파이프</p>
 <p><img src="/posts/posts/TIL/2023/2023-11/NestJs/Pipes/assets/pipe.png" alt="pipe"></p>
 <h2>Pipes</h2>
@@ -75,25 +75,25 @@ f:I[29306,["$2","$3","$4","$d","$e"],"default"]
 </ol>
 <h2>Binding Pipes</h2>
 <p>파이프를 사용하기 위해서는 Pipe 클래스의 인스턴스를 정상적인 context에 바인딩 시켜야한다. Route Handler의 메소드에 내부 Param 데코레이터의 param 키 값 뒤에 사용하거나, 새로 Pipe 클래스를 초기화하여 생성자에 custom한 errorHttpStatusCode를 주입할 수 있다.</p>
-<figure data-rehype-pretty-code-figure=""><pre style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0" data-language="Typescript" data-theme="dark-plus"><code data-language="Typescript" data-theme="dark-plus" style="display: grid;"><span data-line=""><span>@Get(':id')</span></span>
-<span data-line=""><span>async findOne(@Param('id', ParseIntPipe) id: number) {</span></span>
-<span data-line=""><span>  return this.catsService.findOne(id);</span></span>
-<span data-line=""><span>}</span></span></code></pre></figure>
-<figure data-rehype-pretty-code-figure=""><pre style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0" data-language="Typescript" data-theme="dark-plus"><code data-language="Typescript" data-theme="dark-plus" style="display: grid;"><span data-line=""><span>@Get(':id')</span></span>
-<span data-line=""><span>async findOne(</span></span>
-<span data-line=""><span>  @Param('id', new ParseIntPipe({ errorHttpStatusCode: HttpStatus.NOT_ACCEPTABLE }))</span></span>
-<span data-line=""><span>  id: number,</span></span>
-<span data-line=""><span>) {</span></span>
-<span data-line=""><span>  return this.catsService.findOne(id);</span></span>
-<span data-line=""><span>}</span></span></code></pre></figure>
+<figure data-rehype-pretty-code-figure=""><pre style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0" data-language="typescript" data-theme="dark-plus"><code data-language="typescript" data-theme="dark-plus" style="display: grid;"><span data-line=""><span style="color:#D4D4D4">@</span><span style="color:#DCDCAA">Get</span><span style="color:#D4D4D4">(</span><span style="color:#CE9178">':id'</span><span style="color:#D4D4D4">)</span></span>
+<span data-line=""><span style="color:#9CDCFE">async</span><span style="color:#DCDCAA"> findOne</span><span style="color:#D4D4D4">(@</span><span style="color:#DCDCAA">Param</span><span style="color:#D4D4D4">(</span><span style="color:#CE9178">'id'</span><span style="color:#D4D4D4">, </span><span style="color:#9CDCFE">ParseIntPipe</span><span style="color:#D4D4D4">) </span><span style="color:#9CDCFE">id</span><span style="color:#D4D4D4">: </span><span style="color:#9CDCFE">number</span><span style="color:#D4D4D4">) {</span></span>
+<span data-line=""><span style="color:#C586C0">  return</span><span style="color:#569CD6"> this</span><span style="color:#D4D4D4">.</span><span style="color:#9CDCFE">catsService</span><span style="color:#D4D4D4">.</span><span style="color:#DCDCAA">findOne</span><span style="color:#D4D4D4">(</span><span style="color:#9CDCFE">id</span><span style="color:#D4D4D4">);</span></span>
+<span data-line=""><span style="color:#D4D4D4">}</span></span></code></pre></figure>
+<figure data-rehype-pretty-code-figure=""><pre style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0" data-language="typescript" data-theme="dark-plus"><code data-language="typescript" data-theme="dark-plus" style="display: grid;"><span data-line=""><span style="color:#D4D4D4">@</span><span style="color:#DCDCAA">Get</span><span style="color:#D4D4D4">(</span><span style="color:#CE9178">':id'</span><span style="color:#D4D4D4">)</span></span>
+<span data-line=""><span style="color:#9CDCFE">async</span><span style="color:#DCDCAA"> findOne</span><span style="color:#D4D4D4">(</span></span>
+<span data-line=""><span style="color:#D4D4D4">  @</span><span style="color:#DCDCAA">Param</span><span style="color:#D4D4D4">(</span><span style="color:#CE9178">'id'</span><span style="color:#D4D4D4">, </span><span style="color:#569CD6">new</span><span style="color:#DCDCAA"> ParseIntPipe</span><span style="color:#D4D4D4">({ </span><span style="color:#9CDCFE">errorHttpStatusCode:</span><span style="color:#9CDCFE"> HttpStatus</span><span style="color:#D4D4D4">.</span><span style="color:#4FC1FF">NOT_ACCEPTABLE</span><span style="color:#D4D4D4"> }))</span></span>
+<span data-line=""><span style="color:#9CDCFE">  id</span><span style="color:#D4D4D4">: </span><span style="color:#9CDCFE">number</span><span style="color:#D4D4D4">,</span></span>
+<span data-line=""><span style="color:#D4D4D4">) {</span></span>
+<span data-line=""><span style="color:#C586C0">  return</span><span style="color:#569CD6"> this</span><span style="color:#D4D4D4">.</span><span style="color:#9CDCFE">catsService</span><span style="color:#D4D4D4">.</span><span style="color:#DCDCAA">findOne</span><span style="color:#D4D4D4">(</span><span style="color:#9CDCFE">id</span><span style="color:#D4D4D4">);</span></span>
+<span data-line=""><span style="color:#D4D4D4">}</span></span></code></pre></figure>
 <h2>Global Pipes</h2>
 <p>파이프는 전역적으로 설정하여 서버 애플리케이션 전체 Route Handler에 해당 pipe를 추가할 수 있다.</p>
-<figure data-rehype-pretty-code-figure=""><pre style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0" data-language="Typescript" data-theme="dark-plus"><code data-language="Typescript" data-theme="dark-plus" style="display: grid;"><span data-line=""><span>async function bootstrap() {</span></span>
-<span data-line=""><span>  const app = await NestFactory.create(AppModule);</span></span>
-<span data-line=""><span>  app.useGlobalPipes(new ValidationPipe());</span></span>
-<span data-line=""><span>  await app.listen(8000);</span></span>
-<span data-line=""><span>}</span></span>
-<span data-line=""><span>bootstrap();</span></span></code></pre></figure>
+<figure data-rehype-pretty-code-figure=""><pre style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0" data-language="typescript" data-theme="dark-plus"><code data-language="typescript" data-theme="dark-plus" style="display: grid;"><span data-line=""><span style="color:#569CD6">async</span><span style="color:#569CD6"> function</span><span style="color:#DCDCAA"> bootstrap</span><span style="color:#D4D4D4">() {</span></span>
+<span data-line=""><span style="color:#569CD6">  const</span><span style="color:#4FC1FF"> app</span><span style="color:#D4D4D4"> = </span><span style="color:#C586C0">await</span><span style="color:#9CDCFE"> NestFactory</span><span style="color:#D4D4D4">.</span><span style="color:#DCDCAA">create</span><span style="color:#D4D4D4">(</span><span style="color:#9CDCFE">AppModule</span><span style="color:#D4D4D4">);</span></span>
+<span data-line=""><span style="color:#9CDCFE">  app</span><span style="color:#D4D4D4">.</span><span style="color:#DCDCAA">useGlobalPipes</span><span style="color:#D4D4D4">(</span><span style="color:#569CD6">new</span><span style="color:#DCDCAA"> ValidationPipe</span><span style="color:#D4D4D4">());</span></span>
+<span data-line=""><span style="color:#C586C0">  await</span><span style="color:#9CDCFE"> app</span><span style="color:#D4D4D4">.</span><span style="color:#DCDCAA">listen</span><span style="color:#D4D4D4">(</span><span style="color:#B5CEA8">8000</span><span style="color:#D4D4D4">);</span></span>
+<span data-line=""><span style="color:#D4D4D4">}</span></span>
+<span data-line=""><span style="color:#DCDCAA">bootstrap</span><span style="color:#D4D4D4">();</span></span></code></pre></figure>
 <p>하지만 GateWay나 MicroServices를 사용하는 경우, <code>useGlobalPipes</code>를 통해 파이프를 전역적으로 설정할 수 없어서 AppModule(혹은 서버 애플리케이션의 의존성을 관리하는 Module)단에서 따로 Providers에 추가해줘야한다.</p>
 <figure data-rehype-pretty-code-figure=""><pre style="background-color:#1E1E1E;color:#D4D4D4" tabindex="0" data-language="typescript" data-theme="dark-plus"><code data-language="typescript" data-theme="dark-plus" style="display: grid;"><span data-line=""><span style="color:#C586C0">import</span><span style="color:#D4D4D4"> { </span><span style="color:#9CDCFE">Module</span><span style="color:#D4D4D4"> } </span><span style="color:#C586C0">from</span><span style="color:#CE9178"> '@nestjs/common'</span><span style="color:#D4D4D4">;</span></span>
 <span data-line=""><span style="color:#C586C0">import</span><span style="color:#D4D4D4"> { </span><span style="color:#9CDCFE">APP_PIPE</span><span style="color:#D4D4D4"> } </span><span style="color:#C586C0">from</span><span style="color:#CE9178"> '@nestjs/core'</span><span style="color:#D4D4D4">;</span></span>
