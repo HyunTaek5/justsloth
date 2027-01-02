@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/_next/static/chunks/29mkczu5z22zz.js"
-3:"/_next/static/chunks/2yll_2vv8np75.js"
+3:"/_next/static/chunks/2v40t3qxqo8wx.js"
 4:"/_next/static/chunks/06agw4bohkool.js"
 5:I[8499,["$2","$3","$4"],"themeInitScript"]
 6:"GoogleTagManager"
@@ -11,7 +11,7 @@ a:I[8499,["$2","$3","$4"],"ThemeProvider"]
 b:I[39756,["$2","$3","$4"],"default"]
 c:I[37457,["$2","$3","$4"],"default"]
 d:"/_next/static/chunks/2yhisf9csll42.js"
-e:"/_next/static/chunks/1ui3a50vjyvew.js"
+e:"/_next/static/chunks/1e5souj0o4ne9.js"
 f:I[29306,["$2","$3","$4","$d","$e"],"default"]
 10:I[54576,["$2","$3","$4"],"GoogleAnalytics"]
 12:"/_next/static/chunks/2ymufyg82d83c.js"
@@ -28,22 +28,22 @@ f:I[29306,["$2","$3","$4","$d","$e"],"default"]
 24:I[68027,["$2","$3","$4"],"default",1]
 :HL["https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css","style",{"crossOrigin":"anonymous"}]
 18:X
-19:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L1a",[["$","script","script-0",{"src":"/_next/static/chunks/2m4orh5v2gdnv.js","async":true,"nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}],"p":false,"v":null}}]]
+19:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L1a",[["$","script","script-0",{"src":"/_next/static/chunks/3ln2v3tyzub7w.js","async":true,"nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}],"p":false,"v":null}}]]
 17:[["children",{"s":{"n":"slug","t":"c","k":"posts/TIL/2023/2023-11/Nginx","s":["desktop","posts","resume"]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$18"},"c":"$Q19"}]]
-11:[["children",{"s":"(blog)","h":131584,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2ymufyg82d83c.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1ui3a50vjyvew.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":[["$","$L15",null,{}],["$","$L16",null,{"children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lf",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q17"}]]
-0:{"P":null,"c":["","posts","TIL","2023","2023-11","Nginx",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/29mkczu5z22zz.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2yll_2vv8np75.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/06agw4bohkool.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$5"}}],["$","link",null,{"rel":"preconnect","href":"https://cdn.jsdelivr.net","crossOrigin":"anonymous"}],["$","link",null,{"rel":"stylesheet","href":"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css","crossOrigin":"anonymous"}]]}],["$","$L7",null,{"gtmId":"GTM-53RCDFWB"}],["$","body",null,{"children":[["$","$L8",null,{}],["$","$L9",null,{"children":["$","$La",null,{"children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lf",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}],["$","div",null,{"id":"modal-root"}]]}],["$","$L10",null,{"gaId":"G-EEPZ0FD9TM"}]]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$24",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"D1seWwgevZ4rpKCJ7xd0R"}
-25:"/_next/static/chunks/2m4orh5v2gdnv.js"
+11:[["children",{"s":"(blog)","h":131584,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2ymufyg82d83c.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1e5souj0o4ne9.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":[["$","$L15",null,{}],["$","$L16",null,{"children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lf",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q17"}]]
+0:{"P":null,"c":["","posts","TIL","2023","2023-11","Nginx",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/29mkczu5z22zz.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2v40t3qxqo8wx.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/06agw4bohkool.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$5"}}],["$","link",null,{"rel":"preconnect","href":"https://cdn.jsdelivr.net","crossOrigin":"anonymous"}],["$","link",null,{"rel":"stylesheet","href":"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css","crossOrigin":"anonymous"}]]}],["$","$L7",null,{"gtmId":"GTM-53RCDFWB"}],["$","body",null,{"children":[["$","$L8",null,{}],["$","$L9",null,{"children":["$","$La",null,{"children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lf",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}],["$","div",null,{"id":"modal-root"}]]}],["$","$L10",null,{"gaId":"G-EEPZ0FD9TM"}]]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$24",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"4meMwvuvG_VHFW6zjikm2"}
+25:"/_next/static/chunks/3ln2v3tyzub7w.js"
 26:I[67055,["$2","$3","$4","$12","$e","$25"],"PostClient"]
 18:C
-27:Tb72,<p>Github Action 기반 지속가능한 무중단 배포 자동화</p>
+27:Tba8,<p>Github Action 기반 지속가능한 무중단 배포 자동화</p>
 <h2>개요</h2>
 <p>사내에서 MVP 프로젝트 배포시 api 서버의 경우, <code>EC2</code> 인스턴스에 레포를 pull 받고 빌드하여 <code>pm2</code>와 <code>Nginx</code>를 인스턴스 환경에 직접 설치하여 <code>pm2</code>로 api 프로세스를 실행시켜 무중단 상태를 유지시키며 배포하는 방식을 사용하고 있었다.</p>
 <p>기존 배포 방식의 api 서버 내부 프로세스 모식도이다.
-<img src="/posts/posts/TIL/2023/2023-11/Nginx/assets/png/architecture-old.png" alt="architecture-old"></p>
+<img src="/posts/posts/TIL/2023/2023-11/Nginx/assets/png/architecture-old.png" alt="architecture-old" width="1483" height="1005"></p>
 <h3>문제점</h3>
 <p>기존 배포 방식에서도 <code>Github Action</code>을 사용해서 CI/CD를 <code>SSH</code>로 대상 <code>EC2</code> 인스턴스에 접근하여 배포 스크립트를 실행시키는 방식으로 구현했었다. 하지만 해당 방식의 경우, 간혹 <code>EC2</code> 인스턴스의 메모리 부족 문제로 인해 pull 이후 빌드 단계에서 인스턴스가 멈춰버리는 이슈가 있어 무중단 자동 배포의 안정성이 떨어지는 단점이 있었다. 기존 배포 자동화 방식이 서버 배포시 안정성이 떨어지는 문제를 해결하고자 Docker 컨테이너 기반 배포 방식으로의 변경을 고려하게 되었다.</p>
 <h2>Github-Action 흐름도</h2>
-<p><img src="/posts/posts/TIL/2023/2023-11/Nginx/assets/png/github-action-flow-chart.png" alt="github-action-flow-chart"></p>
+<p><img src="/posts/posts/TIL/2023/2023-11/Nginx/assets/png/github-action-flow-chart.png" alt="github-action-flow-chart" width="1483" height="1005"></p>
 <ol>
 <li>Github 레포에 PR이 머지되면 GithubAction 트리거에 걸려 GithubAction이 실행되고, actions/Checkout을 통해 해당 레포를 Clone한다.</li>
 <li>Github 레포에 미리 세팅해둔 Secrets를 사용하여 Docker Hub에 로그인한다.</li>
